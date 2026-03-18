@@ -1,0 +1,31 @@
+{
+  "heading": "G9AU_DNA: The Blueprint of Life",
+  "topics": [
+    {
+      "heading": "DNA: The Blueprint of Life",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "What is DNA and where is located inside our body? (2 marks)",
+          "text_area": "",
+          "answer": ["DNA is the molecule that carries all the genetic information of a living organism. It acts like an instruction book of life that determines traits such as eye colour, height, hair colour, and many other characteristics. <br>Inside our body, DNA is mainly located in the cells. Within each cell, it is found inside the nucleus. That is why the nucleus is often called the control centre of the cell."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Who discovered DNA? Explain how it was discovered. (3 marks)",
+          "text_area": "",
+          "answer": ["DNA was first discovered by Friedrich Miescher while he was studying pus cells (mainly white blood cells). These cells were taken from used bandages collected in a hospital. <br>When he examined these cells, he found a phosphorus-containing substance inside their nuclei. Since this material came from the nucleus, he named it “nuclein.” <br>Later, scientists understood that nuclein was actually DNA."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Observe the given diagram and write the names of the labelled parts A, B, C, and D.<br><img width='30%' src='./assests/images/1.png'><br>A: __________________<br>B: __________________<br>C: __________________<br>D: __________________<br><b>Hint:</b> Nucleotide, Nitrogenous base, Pentose sugar, Phosphate group",
+          "text_area": "",
+          "answer": ["A: _Pentose_sugar__<br>B: _Nitrogenous_base_<br>C: _Phosphate_group__<br>D: _Nucleotide__"]
+        }
+      ]
+    }
+  ]
+}
